@@ -1,0 +1,1 @@
+Node.js runs JavaScript outside the browser.
